@@ -36,6 +36,16 @@ Hi, I'm Shima! I'm a software engineer, and I design characters and stickers as 
   <img src="packs/the-whisker-sisters/08-box.webp" width="110" alt="Three cats in a box">
 </p>
 
+### Miss Maple
+
+<p>
+  <img src="packs/miss-maple/01-cozy-scarf.webp" width="110" alt="Miss Maple in a cozy scarf">
+  <img src="packs/miss-maple/03-umbrella.webp" width="110" alt="Miss Maple under an umbrella">
+  <img src="packs/miss-maple/07-pumpkin-hug.webp" width="110" alt="Miss Maple hugging a pumpkin">
+  <img src="packs/miss-maple/10-boo.webp" width="110" alt="Miss Maple surprised by a ghost">
+  <img src="packs/miss-maple/16-cat-cuddle.webp" width="110" alt="Miss Maple cuddling a cat">
+</p>
+
 ## More from me
 
 I also write about development on my blog, [shima.dev](https://shima.dev).
