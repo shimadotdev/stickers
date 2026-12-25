@@ -16,6 +16,16 @@ Hi, I'm Shima! I'm a software engineer, and I design characters and stickers as 
   <img src="packs/jona/01-love.webp" width="110" alt="Jona in love">
 </p>
 
+### Drama Queen
+
+<p>
+  <img src="packs/drama-queen/01-drama-queen.webp" width="110" alt="Drama Queen with a crown">
+  <img src="packs/drama-queen/04-laughing.webp" width="110" alt="Drama Queen laughing">
+  <img src="packs/drama-queen/12-sunglasses.webp" width="110" alt="Drama Queen with sunglasses">
+  <img src="packs/drama-queen/16-popcorn.webp" width="110" alt="Drama Queen eating popcorn">
+  <img src="packs/drama-queen/11-in-love.webp" width="110" alt="Drama Queen in love">
+</p>
+
 ## More from me
 
 I also write about development on my blog, [shima.dev](https://shima.dev).
