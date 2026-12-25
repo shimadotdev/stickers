@@ -26,6 +26,16 @@ Hi, I'm Shima! I'm a software engineer, and I design characters and stickers as 
   <img src="packs/drama-queen/11-in-love.webp" width="110" alt="Drama Queen in love">
 </p>
 
+### The Whisker Sisters
+
+<p>
+  <img src="packs/the-whisker-sisters/01-in-love.webp" width="110" alt="The Whisker Sisters in love">
+  <img src="packs/the-whisker-sisters/02-queen.webp" width="110" alt="Tabby cat with a crown">
+  <img src="packs/the-whisker-sisters/03-sunglasses.webp" width="110" alt="Cat with sunglasses">
+  <img src="packs/the-whisker-sisters/07-angry.webp" width="110" alt="Angry cat">
+  <img src="packs/the-whisker-sisters/08-box.webp" width="110" alt="Three cats in a box">
+</p>
+
 ## More from me
 
 I also write about development on my blog, [shima.dev](https://shima.dev).
